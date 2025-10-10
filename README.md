@@ -1,1 +1,2 @@
-Inspiration from the Neovim Kickstarter to set up my configuration. Modularized and easy to add/remove plugins.
+ Neovim config that is modularized and easy to add/remove plugins.
+
